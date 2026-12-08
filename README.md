@@ -133,9 +133,9 @@ GPL-2.0-or-later — see the [LICENSE](LICENSE) file for details.
 ## Credits
 
 Page Info Tabs was created by David Steeb and is maintained by
-[b13 GmbH](https://b13.com/?utm_source=page_info_tabs&utm_medium=readme), Stuttgart, Germany.
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=page-info-tabs), Stuttgart, Germany.
 
-[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=page_info_tabs&utm_medium=readme)
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=page-info-tabs)
 that help us deliver value in client projects. As part of our work, we focus on
 testing and best practices to ensure long-term performance, reliability, and
 results in all our code.
