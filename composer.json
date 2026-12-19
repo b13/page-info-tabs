@@ -2,6 +2,12 @@
 	"name": "b13/page-info-tabs",
 	"type": "typo3-cms-extension",
 	"description": "Organizes page module header sections into Bootstrap 5 tabs",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=page-info-tabs",
+	"support": {
+		"docs": "https://github.com/b13/page-info-tabs#readme",
+		"source": "https://github.com/b13/page-info-tabs",
+		"issues": "https://github.com/b13/page-info-tabs/issues"
+	},
 	"license": "GPL-2.0-or-later",
 	"authors": [
 		{
