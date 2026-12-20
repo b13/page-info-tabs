@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.1.0] — 2026-10-14
+## [1.1.0] — 2026-12-21
 
 ### Added
 - **Available in the TYPO3 Extension Repository** as `page_info_tabs`.
