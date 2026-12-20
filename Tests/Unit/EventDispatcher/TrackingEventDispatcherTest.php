@@ -178,10 +178,19 @@ final class TrackingEventDispatcherTest extends TestCase
      */
     private function dispatch(array $listeners, array $explicitSections = []): ModifyPageLayoutContentEvent
     {
-        $event = new ModifyPageLayoutContentEvent(
+        $arguments = [
             new ServerRequest('https://example.com/typo3/module/web/layout'),
             (new \ReflectionClass(ModuleTemplate::class))->newInstanceWithoutConstructor(),
-        );
+        ];
+        // TYPO3 v14 adds a PageContext as third constructor argument
+        $parameters = (new \ReflectionMethod(ModifyPageLayoutContentEvent::class, '__construct'))->getParameters();
+        $pageContextType = isset($parameters[2]) ? $parameters[2]->getType() : null;
+        if ($pageContextType instanceof \ReflectionNamedType) {
+            /** @var class-string $pageContextClass */
+            $pageContextClass = $pageContextType->getName();
+            $arguments[] = (new \ReflectionClass($pageContextClass))->newInstanceWithoutConstructor();
+        }
+        $event = (new \ReflectionClass(ModifyPageLayoutContentEvent::class))->newInstanceArgs($arguments);
         $result = $this->createDispatcher($listeners, $explicitSections)->dispatch($event);
         self::assertSame($event, $result);
         return $event;
