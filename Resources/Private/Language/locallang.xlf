@@ -9,6 +9,9 @@
 			<trans-unit id="tab.blog" resname="tab.blog">
 				<source>Blog</source>
 			</trans-unit>
+			<trans-unit id="tab.ai_bot_tracker" resname="tab.ai_bot_tracker">
+				<source>AI Bots</source>
+			</trans-unit>
 			<trans-unit id="tab.view_tracker" resname="tab.view_tracker">
 				<source>Page Views</source>
 			</trans-unit>

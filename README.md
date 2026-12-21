@@ -68,6 +68,10 @@ $GLOBALS['TYPO3_CONF_VARS']['EXTENSIONS']['page_info_tabs']['priorities']['blog'
 
 Lower priority = leftmost tab. Non-numeric values are ignored.
 
+Without configuration, "Page Views" (`view_tracker`, priority 10) comes
+first, followed by "AI Bots" (`ai_bot_tracker`, priority 20). Other tabs
+start at priority 50 in the order of their listeners.
+
 ## Finding the Extension Key
 
 Each tab panel includes an HTML comment with the detected key. Inspect

@@ -11,6 +11,10 @@
 				<source>Blog</source>
 				<target state="translated">Blog</target>
 			</trans-unit>
+			<trans-unit id="tab.ai_bot_tracker" resname="tab.ai_bot_tracker">
+				<source>AI Bots</source>
+				<target state="translated">KI-Bots</target>
+			</trans-unit>
 			<trans-unit id="tab.view_tracker" resname="tab.view_tracker">
 				<source>Page Views</source>
 				<target state="translated">Seitenaufrufe</target>

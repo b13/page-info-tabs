@@ -15,6 +15,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   labels for `blog` and `view_tracker` come from a language file with English
   and German labels. Configured labels are translated into the language of the
   backend user.
+- **Default label and order for the AI Bot Tracker.** Its tab is labeled
+  "AI Bots" and comes after "Page Views", which is now the first tab.
 
 ### Changed
 - **The tab bar is rendered with the current request.** Fluid view helpers
