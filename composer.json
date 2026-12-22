@@ -3,7 +3,7 @@
 	"type": "typo3-cms-extension",
 	"description": "Organizes page module header sections into Bootstrap 5 tabs",
 	"keywords": ["TYPO3", "TYPO3 CMS", "page module", "backend", "tabs"],
-	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=page-info-tabs",
+	"homepage": "https://b13.com/typo3-extensions/page-info-tabs?utm_source=packagist&utm_medium=referral&utm_campaign=page-info-tabs",
 	"license": "GPL-2.0-or-later",
 	"authors": [
 		{
